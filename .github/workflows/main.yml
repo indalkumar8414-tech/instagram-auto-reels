@@ -1,0 +1,22 @@
+
+name: Instagram Auto Reels
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "30 2 * * *"
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v6
+
+      - name: Check cloud runner
+        run: |
+          echo "Instagram automation project started"
+          echo "GitHub cloud runner is working"
+          echo "Date: $(date)"
+          echo "Repository: $GITHUB_REPOSITORY"
